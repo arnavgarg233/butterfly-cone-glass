@@ -1,6 +1,6 @@
 # Emergence of a Deterministic Butterfly Cone in Structural Glasses
 
-![Accepted](https://img.shields.io/badge/Accepted-brightgreen) *Journal of Non-Crystalline Solids*
+*Journal of Non-Crystalline Solids*, accepted
 
 <p align="center"><img src="results/figures/readme_cone.png" width="100%" alt="A single kick spreads through the glass as a cone with a constant front speed"></p>
 
@@ -32,10 +32,17 @@ The replay recomputes `83` of the `101` frozen values, re-reads `18`, runs the t
 - `results/`: retained tables, figures, and checksums
 - `results/revision/`: summary of the annealing and diameter-scaled kick runs added in the revision, made by `scripts/revision_*.py` and `scripts/figures/fig_revision.py`
 
+## Citation
+
+```bibtex
+@article{garg2026butterfly,
+  title   = {Emergence of a Deterministic Butterfly Cone in Structural Glasses},
+  author  = {Garg, Arnav},
+  journal = {Journal of Non-Crystalline Solids},
+  note    = {Accepted},
+}
+```
+
 ## License
 
 MIT, see [LICENSE](LICENSE). External assets remain subject to their original terms.
-
-## Citation
-
-Arnav Garg. “Emergence of a deterministic butterfly cone in structural glasses.” *Journal of Non-Crystalline Solids* (accepted). DOI forthcoming.
